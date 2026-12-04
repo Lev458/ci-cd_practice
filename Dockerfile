@@ -13,4 +13,4 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
 
 # 5. Команда, которая запустится при старте контейнера
-CMD ["python", "app.py"]
+CMD ["python", "app.py"
